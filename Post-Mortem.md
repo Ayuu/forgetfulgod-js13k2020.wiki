@@ -442,6 +442,7 @@ Unit tests on features are very important. They help reduce regression bugs and 
 
 #### Packages
 * [archiver](https://npmjs.com/package/archiver) - Compress the project in a zip file
+* [cheerio](https://npmjs.com/package/cheerio) - Helper to inject Javascript and CSS code to `index.html` pre-minification (to avoid having to load them externally)
 * [csso](https://npmjs.com/package/csso) - CSS optimizer & minifier
 * [eslint](https://npmjs.com/package/eslint) - Coding style helper
 * [eslint-config-prettier](https://npmjs.com/package/eslint-config-prettier) - Coding style helper
